@@ -82,3 +82,5 @@ footer{padding:20px;text-align:center;background:#fafafa;font-size:13px}
   .slick-prev{left:-14px}.slick-next{right:-14px}
   .slick-dots button{width:10px;height:18px}
 }
+
+.overview{max-width:960px;margin:12px auto 32px}.overview a,.overview img{display:block}.overview img{width:100%;height:auto;cursor:zoom-in}.overview figcaption{max-width:84ch;margin:10px auto 0;color:#555;font-size:14px;line-height:1.55;text-align:center}
